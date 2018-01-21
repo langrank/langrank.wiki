@@ -6,5 +6,8 @@
 # Scala         2.12.4
 # TypeScript    2.6
 # PHP           7.2.1
+# Dart          1.24.6
+# Elixir        1.6
+# Erlang        20.2
 # JavaScript    -
 
